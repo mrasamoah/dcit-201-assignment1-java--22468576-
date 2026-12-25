@@ -5,13 +5,13 @@ public class VehicleTest {
 
         Vehicle[] vehicles = {
 
-            new Trotro("GR-1234-24", 15, 5.0, "Legon to Madina"),
+            new Trotro("GR-1894-24", 18, 9.0, "Kasoa to Madina"),
 
-            new Taxi("GW-4567-25", 10.0, true),
+            new Taxi("GW-4567-12", 20.0, true),
 
-            new IntercityBus("GT-7890-24", 50, 30.0, "STC"),
+            new IntercityBus("GT-9054-24", 55, 40.0, "STC"),
 
-            new VipBus("GV-1234-25", 30, 50.0, "VIP Jeoun", true)
+            new VipBus("AS-2374-25", 60, 50.0, "VIP Jeoun", true)
         };
 
         for (Vehicle vehicle : vehicles) {
