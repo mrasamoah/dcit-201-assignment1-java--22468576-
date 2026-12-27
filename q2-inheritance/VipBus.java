@@ -1,4 +1,4 @@
-
+//Asamoah Kingley Ofosu 22468576 Question 2
 public class VipBus extends IntercityBus {
 
     private boolean hasWifi;

@@ -1,4 +1,4 @@
-
+//Asamoah Kingley Ofosu 22468576 Question 2
 public class IntercityBus extends Vehicle {
 
     private String company;
