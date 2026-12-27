@@ -1,3 +1,4 @@
+//Asamoah Kingley Ofosu 22468576 Question 1
 public class MoMoWallet{
     private String ownerName;
     private final String phoneNumber;
