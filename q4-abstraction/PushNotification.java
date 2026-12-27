@@ -1,4 +1,4 @@
-
+//Asamoah Kingley Ofosu 22468576 Question 4
 public class PushNotification extends Notification {
 
     public PushNotification(String recipient, String message) {

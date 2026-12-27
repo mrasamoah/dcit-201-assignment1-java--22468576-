@@ -1,4 +1,4 @@
-
+//Asamoah Kingley Ofosu 22468576 Question 4
 public abstract class Notification {
 
     private final String recipient;
