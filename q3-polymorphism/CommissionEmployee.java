@@ -1,4 +1,4 @@
-
+//Asamoah Kingley Ofosu 22468576 Question 3
 public class CommissionEmployee extends Employee {
 
     private double salesTotal;
